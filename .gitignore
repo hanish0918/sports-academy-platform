@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+coverage/
+test-results/
+playwright-report/
+reports/
+tsconfig.tsbuildinfo
+.env
+.env.*
+*.log
+.DS_Store
